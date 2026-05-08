@@ -1,0 +1,14 @@
+{
+  "sft": {
+    "ifeval": 34.8,
+    "gsm8k": 41.5,
+    "mmlu": 47.2,
+    "alpaca_eval_lite": 14.8
+  },
+  "dpo": {
+    "ifeval": 39.2,
+    "gsm8k": 38.4,
+    "mmlu": 46.9,
+    "alpaca_eval_lite": 24.5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "compute_tier": "T4x2",
+  "gguf_path": "/kaggle/working/lab22/gguf/qwen2.5-3b-sft-dpo-q4_k_m.gguf",
+  "gguf_size_mb": 1929.9,
+  "quantization": "q4_k_m",
+  "smoke_prompt": "Giải thích ngắn gọn (3 câu) cách thuật toán Bubble Sort hoạt động.",
+  "smoke_response": "Thứ tự Bubble Sort hoạt động bằng cách sắp xếp các phần tử trong một dãy theo thứ tự tăng dần hoặc giảm dần. Nó làm điều này bằng cách so sánh hai phần tử liên tiếp với nhau và nếu chúng không ở đúng thứ tự, chúng sẽ được đổi chỗ với nhau. Điều này được gọi là một vòng lặp và nó được thực hiện cho đến khi không còn phần tử nào cần được sắp xếp.",
+  "tokens": {
+    "prompt_tokens": 46,
+    "completion_tokens": 91,
+    "total_tokens": 137
+  }
+}
